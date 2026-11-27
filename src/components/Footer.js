@@ -5,6 +5,9 @@ export default function Footer() {
       <div className="mt-2 flex justify-center gap-4">
         <a href="/safety" className="underline">Safety tips</a>
         <a href="/legal" className="underline">Terms and Privacy</a>
+        <a href="https://wa.me/254799322847?text=My%20feedback%3A%20" target="_blank" className="underline">
+          Send Feedback
+        </a>
       </div>
     </footer>
   );
